@@ -1,0 +1,4 @@
+# Validated on CPython 3.12 (Linux).
+numpy==2.6.0
+matplotlib==3.10.8
+PySCIPOpt==6.4.0

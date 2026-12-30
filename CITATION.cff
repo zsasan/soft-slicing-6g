@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the associated Scientific Reports article when using this research code."
+title: "Balancing resource utilization and slice dissatisfaction through dynamic soft slicing for 6G wireless networks"
+type: software
+authors:
+  - family-names: Sasan
+    given-names: Zeinab
+preferred-citation:
+  type: article
+  title: "Balancing resource utilization and slice dissatisfaction through dynamic soft slicing for 6G wireless networks"
+  authors:
+    - family-names: Sasan
+      given-names: Zeinab
+    - family-names: Khorsandi
+      given-names: Siavash
+  journal: Scientific Reports
+  year: 2025
+  volume: 15
+  article-number: "22987"
+  doi: "10.1038/s41598-025-06521-9"
